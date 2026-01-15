@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Portföy Web Sitesi</title>
+    <link rel="icon" href="icon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://cdn.boxicons.com/3.0.6/fonts/basic/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <!-- HEADER START -->
+    <header class="header">
+        <a href="#home" class="logo">Kişisel Portföy Sitesi</a>
+        <i class='bx bx-menu' id="menu-icon"></i> 
+        <nav class="navbar">
+            <a href="#home" class="active">Ana Sayfa</a>
+            <a href="#Education">Eğitim</a>
+            <a href="#Services">Hizmetler</a>
+            <a href="#Testimonial">Geri Dönüşler</a>
+            <a href="#Gallery">Galeri</a> 
+            <a href="#Contact">İletişim</a>
+        </nav>
+    </header>
+    <!-- HEADER END -->
+
+    <!-- HOME START -->
+    <section class="home" id="home">
+        <div class="home-container">
+            <div class="home-content">
+                <h1>Merhaba, ben Mina Deri</h1>
+                <h3 class="text-animation">
+                    Bu benim ağ tabanlı programlama dersi için hazırladığım ödev. 
+                    <span></span>
+                </h3>
+                <p>
+                    Merhaba kişisel portföy web siteme hoş geldiniz! Ben, 23291738 numaralı öğrenciniz Mina Deri. Bu site, Ağ Tabanlı Programlama dersi kapsamında hazırladığım bir öğrenci projesi olmasının yanı sıra, gelecekteki çalışmalarımı, eğitim hayatımı ve yeteneklerimi sergileyeceğim kişisel dijital vitrinim olarak tasarlanmıştır. Web teknolojilerine olan ilgimi ve bu ders süresince öğrendiğim HTML, CSS ve JavaScript gibi temel bilgileri uygulayarak hayata geçirdiğim bu çalışmayı sizlere sunmaktan mutluluk duyuyorum.
+                </p>
+                
+                <div class="btn-group">
+                    <a href="#" class="btn" id="cvButton">CV</a>
+                    <a href="#Contact" class="btn">İletişim</a>
+                </div>
+            </div>
+            
+            <div class="home-img">
+                <img src="logo.webp" alt="Mina Deri">
+            </div>
+        </div>
+    </section>
+    <!-- HOME END -->
+
+    <!-- EĞİTİM BÖLÜMÜ -->
+    <section class="education" id="Education">
+        <h2 class="heading">Eğitim <span>Geçmişim</span></h2>
+        
+        <div class="timeline">
+            <!-- Kart 1: Ankara Üniversitesi -->
+            <div class="timeline-item">
+                <div class="timeline-date">2023 - Devam Ediyor</div>
+                <div class="timeline-content">
+                    <h3>Ankara Üniversitesi</h3>
+                    <h4>Bilgisayar Mühendisliği / Yazılım Mühendisliği</h4>
+                    <p>
+                        • Ağ Tabanlı Programlama dersi alıyorum<br>
+                        • Web teknolojileri ve programlama üzerine odaklanıyorum<br>
+                        • Aktif olarak projeler geliştiriyorum
+                    </p>
+                    <div class="timeline-tags">
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Ağ Programlama</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Kart 2: Nesibe Aydın Fen Lisesi -->
+            <div class="timeline-item">
+                <div class="timeline-date">2019 - 2023</div>
+                <div class="timeline-content">
+                    <h3>Nesibe Aydın Fen Lisesi</h3>
+                    <h4>Fen-Matematik Bölümü</h4>
+                    <p>
+                        • Üniversite sınavına hazırlık süreci<br>
+                        • Proje tabanlı öğrenme deneyimi<br>
+                        • Matematik ve fen bilimlerinde temel oluşturma
+                    </p>
+                    <div class="timeline-tags">
+                        <span class="tag">Matematik</span>
+                        <span class="tag">Fizik</span>
+                        <span class="tag">Proje Yönetimi</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Kart 3: Gelecek Hedefleri -->
+            <div class="timeline-item">
+                <div class="timeline-date">Gelecek Planlarım</div>
+                <div class="timeline-content">
+                    <h3>Gelecek Hedeflerim</h3>
+                    <h4>Yazılım Geliştirici & Mühendis</h4>
+                    <p>
+                        • Full-stack web geliştirme uzmanı olmak<br>
+                        • Yapay zeka ve makine öğrenmesi alanında ilerlemek<br>
+                        • Uluslararası projelerde yer almak
+                    </p>
+                    <div class="timeline-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">AI/ML</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HİZMETLER BÖLÜMÜ -->
+    <section class="services" id="Services">
+        <h2 class="heading">Uzmanlık <span>Alanlarım</span></h2>
+        
+        <div class="services-container">
+            <!-- Kart 1: Programlama Dilleri -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class='bx bx-code-alt'></i>
+                </div>
+                <h3>Programlama Dilleri</h3>
+                <p>
+                    <strong>Python, Java, C</strong> dillerinde projeler geliştirebilirim.
+                    Algoritma ve problem çözme becerilerimle etkili kod yazıyorum.
+                </p>
+                <div class="service-skills">
+                    <span>Python</span>
+                    <span>Java</span>
+                    <span>C</span>
+                    <span>Algoritma</span>
+                </div>
+            </div>
+            
+            <!-- Kart 2: OOP & Veri Yapıları -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class='bx bx-structure'></i>
+                </div>
+                <h3>Nesne Yönelimli Programlama</h3>
+                <p>
+                    <strong>OOP prensiplerine</strong> hakimim. Veri yapıları (linked list, stack, queue, tree) 
+                    konusunda bilgiliyim. Temiz ve modüler kod yazıyorum.
+                </p>
+                <div class="service-skills">
+                    <span>OOP</span>
+                    <span>Veri Yapıları</span>
+                    <span>Design Patterns</span>
+                    <span>Clean Code</span>
+                </div>
+            </div>
+            
+            <!-- Kart 3: Web Geliştirme -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class='bx bx-globe'></i>
+                </div>
+                <h3>Web Geliştirme</h3>
+                <p>
+                    <strong>HTML, CSS, JavaScript</strong> ile modern web siteleri tasarlıyorum.
+                    Bu portföy sitesi gibi responsive tasarımlar oluşturabilirim.
+                </p>
+                <div class="service-skills">
+                    <span>HTML/CSS</span>
+                    <span>JavaScript</span>
+                    <span>Responsive</span>
+                    <span>UI/UX</span>
+                </div>
+            </div>
+            
+            <!-- Kart 4: Proje Geliştirme -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class='bx bx-rocket'></i>
+                </div>
+                <h3>Proje Geliştirme</h3>
+                <p>
+                    <strong>Baştan sona proje</strong> geliştirebilirim. Fikirden çalışan ürüne 
+                    kadar tüm süreçleri yönetebilirim. Takım çalışmasına yatkınım.
+                </p>
+                <div class="service-skills">
+                    <span>Proje Yönetimi</span>
+                    <span>Problem Çözme</span>
+                    <span>Takım Çalışması</span>
+                    <span>Git/GitHub</span>
+                </div>
+            </div>
+            
+            <!-- Kart 5: Ağ Programlama -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class='bx bx-network-chart'></i>
+                </div>
+                <h3>Ağ Tabanlı Programlama</h3>
+                <p>
+                    <strong>Ağ iletişim protokolleri</strong> ve socket programlama konusunda 
+                    bilgi sahibiyim. Client-server uygulamaları geliştirebilirim.
+                </p>
+                <div class="service-skills">
+                    <span>Socket</span>
+                    <span>TCP/IP</span>
+                    <span>HTTP</span>
+                    <span>Client-Server</span>
+                </div>
+            </div>
+            
+            <!-- Kart 6: Veritabanı -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class='bx bx-data'></i>
+                </div>
+                <h3>Veritabanı Yönetimi</h3>
+                <p>
+                    Temel <strong>SQL ve veritabanı</strong> yönetimi bilgisine sahibim. 
+                    Veri modelleme ve sorgulama yapabilirim.
+                </p>
+                <div class="service-skills">
+                    <span>SQL</span>
+                    <span>MySQL</span>
+                    <span>Veri Modelleme</span>
+                    <span>CRUD</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GERİ DÖNÜŞLER BÖLÜMÜ -->
+    <section class="testimonials" id="Testimonial">
+        <h2 class="heading">Geri <span>Dönüşler</span></h2>
+        
+        <div class="testimonials-container">
+            <!-- Geri Dönüş 1: Hoca Referansı -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-img">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Prof. Dr. Ahmet Yılmaz">
+                    </div>
+                    <div class="testimonial-info">
+                        <h3>Prof. Dr. Ahmet Yılmaz</h3>
+                        <p>Ağ Tabanlı Programlama Dersi Hocası</p>
+                    </div>
+                    <div class="testimonial-quote">
+                        <i class='bx bxs-quote-alt-left'></i>
+                    </div>
+                </div>
+                
+                <div class="testimonial-content">
+                    <p>
+                        "Mina, Ağ Tabanlı Programlama dersinde gösterdiği özveri ve yaratıcılıkla 
+                        dikkat çekti. Bu portföy sitesi, öğrendiği konseptleri pratiğe dökme 
+                        konusundaki yeteneğinin güzel bir örneğidir."
+                    </p>
+                </div>
+                
+                <div class="testimonial-rating">
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star-half'></i>
+                </div>
+            </div>
+            
+            <!-- Geri Dönüş 2: Takım Arkadaşı -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-img">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b786d4d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Ayşe Demir">
+                    </div>
+                    <div class="testimonial-info">
+                        <h3>Ayşe Demir</h3>
+                        <p>Proje Takım Arkadaşı</p>
+                    </div>
+                    <div class="testimonial-quote">
+                        <i class='bx bxs-quote-alt-left'></i>
+                    </div>
+                </div>
+                
+                <div class="testimonial-content">
+                    <p>
+                        "Mina ile 2 projede birlikte çalıştık. Kod yazma disiplini, problem çözme 
+                        becerisi ve takım çalışmasına olan katkıları takdire şayan. Özellikle 
+                        web teknolojilerindeki yeteneği projelerimizin başarısını artırdı."
+                    </p>
+                </div>
+                
+                <div class="testimonial-rating">
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                </div>
+            </div>
+            
+            <!-- Geri Dönüş 3: Staj Değerlendirmesi -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-img">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Mehmet Kaya">
+                    </div>
+                    <div class="testimonial-info">
+                        <h3>Mehmet Kaya</h3>
+                        <p>Yazılım Geliştirme Takım Lideri</p>
+                    </div>
+                    <div class="testimonial-quote">
+                        <i class='bx bxs-quote-alt-left'></i>
+                    </div>
+                </div>
+                
+                <div class="testimonial-content">
+                    <p>
+                        "Kısa sürede yeni teknolojilere adapte olma ve öğrenme hızı etkileyici. 
+                        Python ve Java konusundaki temel bilgisi sağlam. İletişim becerileri ve 
+                        profesyonel yaklaşımı gelecek vaat ediyor."
+                    </p>
+                </div>
+                
+                <div class="testimonial-rating">
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bx-star'></i>
+                </div>
+            </div>
+            
+            <!-- Geri Dönüş 4: Ders Projesi Değerlendirmesi -->
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="testimonial-img">
+                        <i class='bx bxs-user-circle'></i>
+                    </div>
+                    <div class="testimonial-info">
+                        <h3>Doç. Dr. Zeynep Şahin</h3>
+                        <p>Veri Yapıları Dersi Hocası</p>
+                    </div>
+                    <div class="testimonial-quote">
+                        <i class='bx bxs-quote-alt-left'></i>
+                    </div>
+                </div>
+                
+                <div class="testimonial-content">
+                    <p>
+                        "Veri Yapıları dersindeki algoritma projesinde gösterdiği performans 
+                        üst düzeydeydi. OOP prensiplerini doğru uygulaması ve temiz kod yazması 
+                        dikkat çekici. Başarılarının devamını dilerim."
+                    </p>
+                </div>
+                
+                <div class="testimonial-rating">
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star-half'></i>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Geri Dönüş Slider Kontrolleri -->
+        <div class="testimonial-controls">
+            <button class="prev-btn"><i class='bx bx-chevron-left'></i></button>
+            <div class="dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            <button class="next-btn"><i class='bx bx-chevron-right'></i></button>
+        </div>
+    </section>
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- GALERİ BÖLÜMÜ - İLETİŞİM BÖLÜMÜNDEN HEMEN ÖNCE EKLEYIN -->
+<section class="gallery" id="Gallery">
+    <h2 class="heading">Galeri <span>Çalışmalarım</span></h2>
+    
+    <div class="gallery-container">
+        <!-- Galeri Öğesi 1 - Web Tasarım -->
+        <div class="gallery-item">
+            <img src="https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Web Tasarım Projesi">
+            <div class="gallery-overlay">
+                <h3>Web Geliştirme</h3>
+                <p>Modern ve responsive web siteleri</p>
+                <i class='bx bx-search-alt'></i>
+            </div>
+        </div>
+        
+        <!-- Galeri Öğesi 2 - Kodlama -->
+        <div class="gallery-item">
+            <img src="https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Programlama Projesi">
+            <div class="gallery-overlay">
+                <h3>Programlama</h3>
+                <p>Python, Java ve C projeleri</p>
+                <i class='bx bx-search-alt'></i>
+            </div>
+        </div>
+        
+        <!-- Galeri Öğesi 3 - Laptop Kod -->
+        <div class="gallery-item">
+            <img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=800" alt="UI/UX Tasarım">
+            <div class="gallery-overlay">
+                <h3>UI/UX Tasarım</h3>
+                <p>Kullanıcı dostu arayüzler</p>
+                <i class='bx bx-search-alt'></i>
+            </div>
+        </div>
+        
+        <!-- Galeri Öğesi 4 - Algoritma -->
+        <div class="gallery-item">
+            <img src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Algoritma Projeleri">
+            <div class="gallery-overlay">
+                <h3>Algoritma Projeleri</h3>
+                <p>Veri yapıları ve algoritmalar</p>
+                <i class='bx bx-search-alt'></i>
+            </div>
+        </div>
+        
+        <!-- Galeri Öğesi 5 - Ağ Programlama -->
+        <div class="gallery-item">
+            <img src="https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Ağ Programlama">
+            <div class="gallery-overlay">
+                <h3>Ağ Programlama</h3>
+                <p>Client-Server uygulamaları</p>
+                <i class='bx bx-search-alt'></i>
+            </div>
+        </div>
+        
+        <!-- Galeri Öğesi 6 - Veritabanı -->
+        <div class="gallery-item">
+            <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Veritabanı Projeleri">
+            <div class="gallery-overlay">
+                <h3>Veritabanı Projeleri</h3>
+                <p>SQL ve veri modelleme</p>
+                <i class='bx bx-search-alt'></i>
+            </div>
+        </div>
+
+        <!-- Galeri Öğesi 7 - Mobil -->
+        <div class="gallery-item">
+            <img src="https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mobil Geliştirme">
+            <div class="gallery-overlay">
+                <h3>Mobil Geliştirme</h3>
+                <p>Responsive mobil uygulamalar</p>
+                <i class='bx bx-search-alt'></i>
+            </div>
+        </div>
+
+        <!-- Galeri Öğesi 8 - Yapay Zeka -->
+        <div class="gallery-item">
+            <img src="https://images.pexels.com/photos/355948/pexels-photo-355948.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Gelecek Projeler">
+            <div class="gallery-overlay">
+                <h3>Gelecek Projeler</h3>
+                <p>AI ve makine öğrenmesi</p>
+                <i class='bx bx-search-alt'></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALERİ MODAL - Büyük Resim Görüntüleme -->
+<div id="galleryModal" class="gallery-modal">
+    <span class="gallery-close">&times;</span>
+    <button class="gallery-prev">&#10094;</button>
+    <button class="gallery-next">&#10095;</button>
+    <img class="gallery-modal-content" id="modalImage" alt="Büyük Resim">
+    <div class="gallery-caption" id="modalCaption"></div>
+</div>
+
+
+
+
+
+
+   
+
+
+    <!-- İLETİŞİM BÖLÜMÜ -->
+    <section class="contact" id="Contact">
+        <h2 class="heading">Benimle <span>İletişime Geçin</span></h2>
+        
+        <div class="contact-container">
+            <!-- İletişim Bilgileri -->
+            <div class="contact-info">
+                <h3>İletişim Bilgilerim</h3>
+                
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class='bx bx-envelope'></i>
+                    </div>
+                    <div class="info-content">
+                        <h4>E-posta</h4>
+                        <p>23291738@ogrenci.ankara.edu.tr</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class='bx bx-phone'></i>
+                    </div>
+                    <div class="info-content">
+                        <h4>Telefon</h4>
+                        <p>+90 5XX XXX XX XX</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class='bx bx-map'></i>
+                    </div>
+                    <div class="info-content">
+                        <h4>Konum</h4>
+                        <p>Ankara Üniversitesi, Ankara</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class='bx bx-time'></i>
+                    </div>
+                    <div class="info-content">
+                        <h4>Uygun Olduğum Saatler</h4>
+                        <p>Hafta içi: 18:00 - 22:00<br>
+                           Hafta sonu: 10:00 - 18:00</p>
+                    </div>
+                </div>
+                
+                <!-- Sosyal Medya -->
+                <div class="social-contact">
+                    <h4>Sosyal Medya</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                        <a href="#"><i class='bx bxl-github'></i></a>
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- İletişim Formu -->
+            <div class="contact-form">
+                <h3>Mesaj Gönderin</h3>
+                
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Adınız Soyadınız" required>
+                        <i class='bx bx-user'></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="E-posta Adresiniz" required>
+                        <i class='bx bx-envelope'></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Konu" required>
+                        <i class='bx bx-bookmark'></i>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Mesajınız..." required></textarea>
+                        <i class='bx bx-message-dots'></i>
+                    </div>
+                    
+                    <button type="submit" class="btn">Mesaj Gönder <i class='bx bx-send'></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Mina Deri. Tüm hakları saklıdır.</p>
+            <p>23291738 - Ağ Tabanlı Programlama Dersi Projesi</p>
+            <div class="footer-links">
+                <a href="#home">Ana Sayfa</a> |
+                <a href="#Education">Eğitim</a> |
+                <a href="#Services">Hizmetler</a> |
+                <a href="#Gallery">Galeri</a> |
+                <a href="#Contact">İletişim</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======= CV MODAL ======= -->
+    <div id="cvModal" class="cv-modal">
+        <div class="cv-modal-content">
+            <div class="cv-modal-header">
+                <h2>Özgeçmiş (CV)</h2>
+                <button class="cv-close-btn">&times;</button>
+            </div>
+            
+            <div class="cv-modal-body">
+                <!-- CV içeriği buraya -->
+                <div class="cv-container">
+                    <!-- Sol Sütun -->
+                    <div class="cv-left">
+                        <!-- Profil -->
+                        <div class="cv-section">
+                            <div class="cv-profile">
+                                <div class="cv-profile-img">
+                                    <i class='bx bx-user-circle'></i>
+                                </div>
+                                <h3>Mina Deri</h3>
+                                <p>Yazılım Mühendisliği Öğrencisi</p>
+                            </div>
+                        </div>
+                        
+                        <!-- İletişim -->
+                        <div class="cv-section">
+                            <h4 class="cv-section-title">İletişim</h4>
+                            <div class="cv-contact-item">
+                                <i class='bx bx-envelope'></i>
+                                <span>23291738@ogrenci.ankara.edu.tr</span>
+                            </div>
+                            <div class="cv-contact-item">
+                                <i class='bx bx-phone'></i>
+                                <span>+90 5XX XXX XX XX</span>
+                            </div>
+                            <div class="cv-contact-item">
+                                <i class='bx bx-map'></i>
+                                <span>Ankara, Türkiye</span>
+                            </div>
+                            <div class="cv-contact-item">
+                                <i class='bx bxl-linkedin'></i>
+                                <span>linkedin.com/in/minaderi</span>
+                            </div>
+                            <div class="cv-contact-item">
+                                <i class='bx bxl-github'></i>
+                                <span>github.com/minaderi</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Beceriler -->
+                        <div class="cv-section">
+                            <h4 class="cv-section-title">Teknik Beceriler</h4>
+                            <div class="cv-skill">
+                                <span>Python</span>
+                                <div class="cv-skill-bar">
+                                    <div class="cv-skill-level" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="cv-skill">
+                                <span>Java</span>
+                                <div class="cv-skill-bar">
+                                    <div class="cv-skill-level" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="cv-skill">
+                                <span>C Programming</span>
+                                <div class="cv-skill-bar">
+                                    <div class="cv-skill-level" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="cv-skill">
+                                <span>HTML/CSS</span>
+                                <div class="cv-skill-bar">
+                                    <div class="cv-skill-level" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="cv-skill">
+                                <span>JavaScript</span>
+                                <div class="cv-skill-bar">
+                                    <div class="cv-skill-level" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div class="cv-skill">
+                                <span>SQL</span>
+                                <div class="cv-skill-bar">
+                                    <div class="cv-skill-level" style="width: 65%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Diller -->
+                        <div class="cv-section">
+                            <h4 class="cv-section-title">Diller</h4>
+                            <div class="cv-language">
+                                <span>Türkçe</span>
+                                <span class="cv-language-level">Ana Dil</span>
+                            </div>
+                            <div class="cv-language">
+                                <span>İngilizce</span>
+                                <span class="cv-language-level">İleri Seviye (C1)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Sağ Sütun -->
+                    <div class="cv-right">
+                        <!-- Profil Özeti -->
+                        <div class="cv-section">
+                            <h4 class="cv-section-title">Profil Özeti</h4>
+                            <p>
+                                Ankara Üniversitesi'nde yazılım mühendisliği öğrencisiyim. 
+                                Python, Java ve web teknolojileri konusunda deneyim sahibiyim. 
+                                Problem çözme ve algoritma geliştirme becerilerimle projeler 
+                                üretmeyi hedefliyorum. Takım çalışmasına yatkın, öğrenmeye 
+                                açık ve teknolojiye tutkulu biriyim.
+                            </p>
+                        </div>
+                        
+                        <!-- Eğitim -->
+                        <div class="cv-section">
+                            <h4 class="cv-section-title">Eğitim</h4>
+                            <div class="cv-experience">
+                                <div class="cv-experience-header">
+                                    <h5>Ankara Üniversitesi</h5>
+                                    <span class="cv-date">2023 - Devam Ediyor</span>
+                                </div>
+                                <p class="cv-position">Yazılım Mühendisliği Lisans</p>
+                                <p class="cv-description">
+                                    • Ağ Tabanlı Programlama, Veri Yapıları, Algoritmalar<br>
+                                    • Web Programlama, Nesne Yönelimli Programlama<br>
+                                    • Ortalama: 3.5/4.0
+                                </p>
+                            </div>
+                            <div class="cv-experience">
+                                <div class="cv-experience-header">
+                                    <h5>Nesibe Aydın Fen Lisesi</h5>
+                                    <span class="cv-date">2019 - 2023</span>
+                                </div>
+                                <p class="cv-position">Fen-Matematik Bölümü</p>
+                                <p class="cv-description">
+                                    • Üniversite sınavına hazırlık süreci<br>
+                                    • Proje tabanlı öğrenme<br>
+                                    • Mezuniyet Notu: 95/100
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Projeler -->
+                        <div class="cv-section">
+                            <h4 class="cv-section-title">Projeler</h4>
+                            <div class="cv-experience">
+                                <div class="cv-experience-header">
+                                    <h5>Kişisel Portföy Web Sitesi</h5>
+                                    <span class="cv-date">2024</span>
+                                </div>
+                                <p class="cv-description">
+                                    • HTML, CSS ve JavaScript kullanarak responsive web sitesi<br>
+                                    • Modern tasarım ve kullanıcı dostu arayüz<br>
+                                    • Form validasyon ve interaktif öğeler
+                                </p>
+                            </div>
+                            <div class="cv-experience">
+                                <div class="cv-experience-header">
+                                    <h5>Öğrenci Yönetim Sistemi</h5>
+                                    <span class="cv-date">2023</span>
+                                </div>
+                                <p class="cv-description">
+                                    • Java ve MySQL kullanarak desktop uygulaması<br>
+                                    • CRUD işlemleri ve veritabanı yönetimi<br>
+                                    • OOP prensiplerine uygun geliştirme
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Sertifikalar -->
+                        <div class="cv-section">
+                            <h4 class="cv-section-title">Sertifikalar</h4>
+                            <ul class="cv-list">
+                                <li>Python for Everybody - University of Michigan (Coursera)</li>
+                                <li>Web Development Fundamentals - Meta (Coursera)</li>
+                                <li>Algorithms and Data Structures - Stanford Online</li>
+                                <li>İngilizce C1 Seviye Sertifikası</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cv-modal-footer">
+                <button class="btn cv-download-btn">
+                    <i class='bx bx-download'></i> CV'yi İndir
+                </button>
+                <button class="btn cv-print-btn">
+                    <i class='bx bx-printer'></i> Yazdır
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
